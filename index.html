@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Corner</title>
-<meta name="claude:search" content="Corner es un temporizador de intervalos para boxeo: rondas, series y ciclos con campana al empezar y terminar cada round. Tiene plantillas de rondas de boxeo, boxeo de sombra y saco, un editor de temporizadores y una pantalla a todo color que cambia según la fase. Parecido a un round timer o cronómetro de gimnasio.">
+<title>Roundz</title>
+<meta name="claude:search" content="Roundz es un temporizador de intervalos para boxeo: rondas, series y ciclos con campana al empezar y terminar cada round. Tiene plantillas de rondas de boxeo, boxeo de sombra y saco, un editor de temporizadores y una pantalla a todo color que cambia según la fase. Parecido a un round timer o cronómetro de gimnasio.">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Corner">
+<meta name="apple-mobile-web-app-title" content="Roundz">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -483,7 +483,7 @@ function updateMedia(st, nx, done) {
   const title = done ? '¡Terminado!' : st.name.toUpperCase();
   const artist = done ? R.t.name : (subText(st) ? subText(st) + ' · ' : '') + (nx ? 'Siguiente: ' + nx.name : 'Último');
   const art = artwork(done ? 'done' : st.kind, done ? 'Fin' : st.name);
-  try { navigator.mediaSession.metadata = new MediaMetadata({ title, artist, album: 'Corner · ' + R.t.name, artwork: art ? [{ src: art, sizes: '512x512', type: 'image/png' }] : [] }); } catch {}
+  try { navigator.mediaSession.metadata = new MediaMetadata({ title, artist, album: 'Roundz · ' + R.t.name, artwork: art ? [{ src: art, sizes: '512x512', type: 'image/png' }] : [] }); } catch {}
 }
 function updatePosition(st, t, done) {
   if (!('mediaSession' in navigator) || !navigator.mediaSession.setPositionState) return;

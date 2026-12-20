@@ -1,4 +1,4 @@
-# Corner
+# Roundz
 
 Temporizador de boxeo (web app). Se abre en Safari y se agrega a la pantalla de inicio.
 
